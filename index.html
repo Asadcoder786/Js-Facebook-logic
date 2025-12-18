@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login Form</title>
 <link rel="stylesheet" href="style.css">
+ <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </head>
 <body>
     <div class="container">
@@ -14,18 +15,19 @@
                 <p>Facebook helps you connect and share with the people in your life</p>
             </div>
             <div class="form">
-               <form action="">
-                 <input type="text" id="email" placeholder="Email address and phone number" required value="Anonymous123@gmail.com">
-                <input type="password"  id="password"  placeholder="password" required class="input2" value="198572839">
-                <button class="button1" onclick="submitHandler()"><a href="dashboard.html" target="_blank" >Log In</a></button>
+               <form onsubmit="submitHandler(event)">
+                 <input type="text" id="email" placeholder="Email address and phone number">
+                <input type="password"  id="password"  placeholder="password"  class="input2" >
+                <button class="button1" >Log In</button>
                 <button class="button2">Forgotten Password</button>
                 <hr>
-                <button class="button3"><a href="register.html" target="_blank">Create New Account</a></button>
+                <button class="button3" >Create New Account</button>
                </form>
             </div>
         </div>
     </div>
 
     <script src="app.js"></script>
+    
 </body>
 </html>
